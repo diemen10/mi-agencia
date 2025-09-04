@@ -118,4 +118,3 @@ export default function Home() {
   );
 }
 
-<div class="bg-sky-500 text-white p-4 rounded">Hola Tailwind</div>
